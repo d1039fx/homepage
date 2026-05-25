@@ -7,6 +7,233 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    ― Hello World! &#x1F609;
+    <main>
+      <div class="resume">
+        <div class="container">
+          <div class="resume__block">
+            <h1 class="contact-info__header">Alex Johnson</h1>
+            <h3 class="contact-info__sub-header">Full-Stack Developer</h3>
+
+            <div class="contact_info_container fh">
+              <div class="contact-info__block">
+                <!-- Location -->
+                <a href="" rel="author" class="contact-info__item">
+                  <div class="contact-info__item-icon-wrapper">
+                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                      <path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"></path>
+                    </svg>
+                  </div>
+                  <span>Lviv, Ukraine</span>
+                </a>
+                
+                <!-- Email -->
+                <a href="mailto:alex.johnson@example.com" class="contact-info__item">
+                  <div class="contact-info__item-icon-wrapper">
+                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                      <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"></path>
+                    </svg>
+                  </div>
+                  <span>alex.johnson@example.com</span>
+                </a>
+
+                <!-- Phone -->
+                <a href="tel:+380123456789" class="contact-info__item">
+                  <div class="contact-info__item-icon-wrapper">
+                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                      <path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"></path>
+                    </svg>
+                  </div>
+                  <span>+380 12 345 6789</span>
+                </a>
+              </div>
+
+              <div class="contact-info__block contact-info__block--center">
+                <img id="avatar" class="contact-info__avatar" src="assets/avatar.png" alt="Avatar" style="cursor: pointer;" />
+              </div>
+
+              <div class="contact-info__block">
+                <!-- LinkedIn -->
+                <a href="https://ua.linkedin.com/company/binary-studio_241166" rel="author" class="contact-info__item">
+                  <div class="contact-info__item-icon-wrapper">
+                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                      <path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path>
+                    </svg>
+                  </div>
+                  <span>binary-studio</span>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/d1039fx" class="contact-info__item">
+                  <div class="contact-info__item-icon-wrapper">
+                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
+                      <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5.7 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-.7zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path>
+                    </svg>
+                  </div>
+                  <span>github.com/d1039fx</span>
+                </a>
+
+                <!-- Telegram -->
+                <a href="https://t.me/alex_johnson_dev" class="contact-info__item">
+                  <div class="contact-info__item-icon-wrapper">
+                    <svg class="contact-info__item-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512">
+                      <path d="M248 8C111 8 0 119 0 256s111 248 248 248 248-111 248-248S385 8 248 8zm121.8 169.9l-40.7 191.8c-3 13.6-11.1 16.9-22.4 10.5l-62-45.7-29.9 28.8c-3.3 3.3-6.1 6.1-12.5 6.1l4.4-63.1 114.9-103.8c5-4.4-1.1-6.9-7.7-2.5l-142 89.4-61.2-19.1c-13.3-4.2-13.6-13.3 2.8-19.7l239.1-92.2c11.1-4 20.8 2.7 17.2 19.5z"></path>
+                    </svg>
+                  </div>
+                  <span>@alex_johnson_dev</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Intro block -->
+          <div class="resume__block">
+            <div class="intro">
+              <div class="intro__icon-wrapper">
+                <svg class="intro__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                  <path d="M464 256h-80v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8c-88.4 0-160 71.6-160 160v240c0 26.5 21.5 48 48 48h128c26.5 0 48-21.5 48-48V304c0-26.5-21.5-48-48-48zm-288 0H96v-64c0-35.3 28.7-64 64-64h8c13.3 0 24-10.7 24-24V56c0-13.3-10.7-24-24-24h-8C71.6 32 0 103.6 0 192v240c0 26.5 21.5 48 48 48h128c26.5 0 48-21.5 48-48V304c0-26.5-21.5-48-48-48z"></path>
+                </svg>
+              </div>
+              <p class="intro_text">I'm Alex, a passionate full-stack developer driven by innovation, clean code, and user-centric designs. With extensive experience in modern web technologies, I love crafting robust backend architectures and sleek, responsive frontend systems to build beautiful digital products.</p>
+            </div>
+          </div>
+
+          <!-- Skills block -->
+          <div class="resume__block">
+            <div class="skills">
+              <h3 class="skills__header">Skills</h3>
+              <p class="skills__text" style="text-align: center;">Problem solving, Continuous Learning, Team Collaboration, JavaScript/TypeScript, React, Node.js, Python, Git, SQL, Docker</p>
+            </div>
+          </div>
+
+          <!-- Experience and additional info block -->
+          <div class="resume__block" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
+            <div class="main-info fh">
+              <div class="experiences">
+                <h3 class="experiences__header">Experience</h3>
+                <div class="experiences__company">
+                  <div class="experiences__company-header">
+                    <span class="experiences__company-header-durability">2022-Present</span>
+                    <h3 class="experiences__company-header-name">Binary Studio</h3>
+                  </div>
+
+                  <div class="experiences__company-project">
+                    <span class="experiences__company-project-role">Full-Stack Developer</span>
+                    <h3 class="experiences__company-project-name">Binary Studio Onboarding Portal</h3>
+                    <ul class="experiences__company-project-responsibilities">
+                      <li>Designed and developed highly scalable backend APIs using Node.js and TypeScript.</li>
+                      <li>Implemented a beautiful and responsive user dashboard with React and CSS.</li>
+                      <li>Integrated automated testing pipeline reducing integration issues by 30%.</li>
+                      <li>Optimized SQL queries resulting in a 2x increase in dashboard loading speed.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="additional-info fv">
+                <div class="additional-info__education">
+                  <h3 class="additional-info__education-header">Education</h3>
+                  <div class="additional-info__education-university">
+                    <span class="additional-info__education-university-durability"> 2021 </span>
+                    <h3 class="additional-info__education-university-speciality">Full-Stack Development</h3>
+                    <p class="additional-info__education-university-name">Binary Studio Academy</p>
+                  </div>
+                </div>
+
+                <div class="additional-info__languages">
+                  <h3 class="additional-info__languages-header">Languages</h3>
+                  <p class="additional-info__languages-item">English (Fluent)</p>
+                  <p class="additional-info__languages-item">Ukrainian (Native)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script>
+      // Secret Easter Egg: Click the avatar for a tech sound synth and floating binary particles!
+      const avatar = document.getElementById('avatar');
+      
+      // Web Audio API Synthesizer sound
+      function playClickSound() {
+        try {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContext) return;
+          const ctx = new AudioContext();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(440, ctx.currentTime); // A4
+          osc.frequency.exponentialRampToValueAtTime(880, ctx.currentTime + 0.15); // A5
+          
+          gain.gain.setValueAtTime(0.1, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.15);
+          
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          
+          osc.start();
+          osc.stop(ctx.currentTime + 0.15);
+        } catch (e) {
+          console.log('Audio Context not allowed yet');
+        }
+      }
+
+      // Generate floating particles
+      function spawnParticle() {
+        const particle = document.createElement('span');
+        particle.innerText = Math.random() > 0.5 ? '1' : '0';
+        particle.style.position = 'absolute';
+        particle.style.color = 'var(--text-decoration-color)';
+        particle.style.fontSize = Math.random() * 12 + 12 + 'px';
+        particle.style.fontFamily = 'monospace';
+        particle.style.pointerEvents = 'none';
+        particle.style.zIndex = '9999';
+        
+        // Position relative to avatar
+        const rect = avatar.getBoundingClientRect();
+        particle.style.left = (window.scrollX + rect.left + rect.width / 2 + (Math.random() - 0.5) * 50) + 'px';
+        particle.style.top = (window.scrollY + rect.top + (Math.random() - 0.5) * 20) + 'px';
+        
+        document.body.appendChild(particle);
+        
+        // Animate up and fade out
+        let speedY = Math.random() * 2 + 1;
+        let opacity = 1;
+        
+        const interval = setInterval(() => {
+          const currentTop = parseFloat(particle.style.top);
+          particle.style.top = (currentTop - speedY) + 'px';
+          opacity -= 0.02;
+          particle.style.opacity = opacity;
+          if (opacity <= 0) {
+            clearInterval(interval);
+            particle.remove();
+          }
+        }, 16);
+      }
+
+      // Dynamic color shift
+      const colors = ['#ff9a00', '#00ffcc', '#ff007f', '#39ff14', '#bd00ff'];
+      let colorIndex = 0;
+
+      if (avatar) {
+        avatar.addEventListener('click', () => {
+          playClickSound();
+          
+          // Cycle theme colors
+          colorIndex = (colorIndex + 1) % colors.length;
+          const nextColor = colors[colorIndex];
+          document.documentElement.style.setProperty('--text-decoration-color', nextColor);
+          document.documentElement.style.setProperty('--border-color', nextColor + '45');
+          
+          // Spawn multiple particles
+          for (let i = 0; i < 15; i++) {
+            setTimeout(spawnParticle, i * 40);
+          }
+        });
+      }
+    </script>
   </body>
 </html>
