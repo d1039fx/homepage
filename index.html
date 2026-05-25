@@ -48,7 +48,7 @@
               </div>
 
               <div class="contact-info__block contact-info__block--center">
-                <img class="contact-info__avatar" src="assets/avatar.png" alt="Avatar" />
+                <img id="avatar" class="contact-info__avatar" src="assets/avatar.png" alt="Avatar" style="cursor: pointer;" />
               </div>
 
               <div class="contact-info__block">
@@ -150,5 +150,90 @@
         </div>
       </div>
     </main>
+    <script>
+      // Secret Easter Egg: Click the avatar for a tech sound synth and floating binary particles!
+      const avatar = document.getElementById('avatar');
+      
+      // Web Audio API Synthesizer sound
+      function playClickSound() {
+        try {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContext) return;
+          const ctx = new AudioContext();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(440, ctx.currentTime); // A4
+          osc.frequency.exponentialRampToValueAtTime(880, ctx.currentTime + 0.15); // A5
+          
+          gain.gain.setValueAtTime(0.1, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + 0.15);
+          
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          
+          osc.start();
+          osc.stop(ctx.currentTime + 0.15);
+        } catch (e) {
+          console.log('Audio Context not allowed yet');
+        }
+      }
+
+      // Generate floating particles
+      function spawnParticle() {
+        const particle = document.createElement('span');
+        particle.innerText = Math.random() > 0.5 ? '1' : '0';
+        particle.style.position = 'absolute';
+        particle.style.color = 'var(--text-decoration-color)';
+        particle.style.fontSize = Math.random() * 12 + 12 + 'px';
+        particle.style.fontFamily = 'monospace';
+        particle.style.pointerEvents = 'none';
+        particle.style.zIndex = '9999';
+        
+        // Position relative to avatar
+        const rect = avatar.getBoundingClientRect();
+        particle.style.left = (window.scrollX + rect.left + rect.width / 2 + (Math.random() - 0.5) * 50) + 'px';
+        particle.style.top = (window.scrollY + rect.top + (Math.random() - 0.5) * 20) + 'px';
+        
+        document.body.appendChild(particle);
+        
+        // Animate up and fade out
+        let speedY = Math.random() * 2 + 1;
+        let opacity = 1;
+        
+        const interval = setInterval(() => {
+          const currentTop = parseFloat(particle.style.top);
+          particle.style.top = (currentTop - speedY) + 'px';
+          opacity -= 0.02;
+          particle.style.opacity = opacity;
+          if (opacity <= 0) {
+            clearInterval(interval);
+            particle.remove();
+          }
+        }, 16);
+      }
+
+      // Dynamic color shift
+      const colors = ['#ff9a00', '#00ffcc', '#ff007f', '#39ff14', '#bd00ff'];
+      let colorIndex = 0;
+
+      if (avatar) {
+        avatar.addEventListener('click', () => {
+          playClickSound();
+          
+          // Cycle theme colors
+          colorIndex = (colorIndex + 1) % colors.length;
+          const nextColor = colors[colorIndex];
+          document.documentElement.style.setProperty('--text-decoration-color', nextColor);
+          document.documentElement.style.setProperty('--border-color', nextColor + '45');
+          
+          // Spawn multiple particles
+          for (let i = 0; i < 15; i++) {
+            setTimeout(spawnParticle, i * 40);
+          }
+        });
+      }
+    </script>
   </body>
 </html>
